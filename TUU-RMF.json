@@ -1,0 +1,20 @@
+{
+ "from": "TUU",
+ "to": "RMF",
+ "from_ar": "تبوك",
+ "to_ar": "مرسى علم",
+ "price": 1272,
+ "date": "2026-12-10",
+ "image": "https://yoridatravel-creator.github.io/fares/img/TUU-RMF.png",
+ "updated": "2026-12-05",
+ "fresh": true,
+ "dates": {
+  "2026-12-10": 1272,
+  "2026-12-17": 1272,
+  "2026-12-24": 1272,
+  "2026-12-31": 1459,
+  "2027-01-05": 1272
+ },
+ "dates_from": "2026-12-10",
+ "dates_to": "2027-01-05"
+}
