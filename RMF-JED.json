@@ -1,0 +1,21 @@
+{
+ "from": "RMF",
+ "to": "JED",
+ "from_ar": "مرسى علم",
+ "to_ar": "جدة",
+ "price": 964,
+ "date": "2026-12-27",
+ "image": "https://yoridatravel-creator.github.io/fares/img/RMF-JED.png",
+ "updated": "2026-12-12",
+ "fresh": true,
+ "dates": {
+  "2026-12-13": 2062,
+  "2026-12-17": 1524,
+  "2026-12-20": 1524,
+  "2026-12-24": 1018,
+  "2026-12-27": 964,
+  "2027-01-05": 983
+ },
+ "dates_from": "2026-12-13",
+ "dates_to": "2027-01-05"
+}

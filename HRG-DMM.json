@@ -1,0 +1,19 @@
+{
+ "from": "HRG",
+ "to": "DMM",
+ "from_ar": "الغردقة",
+ "to_ar": "الدمام",
+ "price": 898,
+ "date": "2026-12-21",
+ "image": "https://yoridatravel-creator.github.io/fares/img/HRG-DMM.png",
+ "updated": "2026-12-12",
+ "fresh": true,
+ "dates": {
+  "2026-12-14": 1060,
+  "2026-12-19": 1245,
+  "2026-12-21": 898,
+  "2027-01-03": 3699
+ },
+ "dates_from": "2026-12-14",
+ "dates_to": "2027-01-03"
+}

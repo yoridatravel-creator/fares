@@ -1,0 +1,21 @@
+{
+ "from": "ELQ",
+ "to": "RMF",
+ "from_ar": "القصيم",
+ "to_ar": "مرسى علم",
+ "price": 840,
+ "date": "2026-12-12",
+ "image": "https://yoridatravel-creator.github.io/fares/img/ELQ-RMF.png",
+ "updated": "2026-12-12",
+ "fresh": true,
+ "dates": {
+  "2026-12-12": 840,
+  "2026-12-16": 840,
+  "2026-12-19": 1515,
+  "2026-12-23": 840,
+  "2027-01-02": 1515,
+  "2027-01-04": 840
+ },
+ "dates_from": "2026-12-12",
+ "dates_to": "2027-01-04"
+}
