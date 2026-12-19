@@ -1,0 +1,17 @@
+{
+ "from": "RMF",
+ "to": "TIF",
+ "from_ar": "مرسى علم",
+ "to_ar": "الطائف",
+ "price": 1016,
+ "date": "2026-12-24",
+ "image": "https://yoridatravel-creator.github.io/fares/img/RMF-TIF.png",
+ "updated": "2026-12-19",
+ "fresh": true,
+ "dates": {
+  "2026-12-24": 1016,
+  "2027-01-05": 1035
+ },
+ "dates_from": "2026-12-24",
+ "dates_to": "2027-01-05"
+}

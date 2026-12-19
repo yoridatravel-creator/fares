@@ -1,0 +1,21 @@
+{
+ "from": "DMM",
+ "to": "RMF",
+ "from_ar": "الدمام",
+ "to_ar": "مرسى علم",
+ "price": 1356,
+ "date": "2026-12-28",
+ "image": "https://yoridatravel-creator.github.io/fares/img/DMM-RMF.png",
+ "updated": "2026-12-19",
+ "fresh": true,
+ "dates": {
+  "2026-12-24": 4429,
+  "2026-12-28": 1356,
+  "2026-12-31": 1450,
+  "2027-01-02": 1591,
+  "2027-01-03": 1599,
+  "2027-01-04": 2032
+ },
+ "dates_from": "2026-12-24",
+ "dates_to": "2027-01-04"
+}

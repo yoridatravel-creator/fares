@@ -1,0 +1,19 @@
+{
+ "from": "RMF",
+ "to": "MED",
+ "from_ar": "مرسى علم",
+ "to_ar": "المدينة المنورة",
+ "price": 1044,
+ "date": "2026-12-20",
+ "image": "https://yoridatravel-creator.github.io/fares/img/RMF-MED.png",
+ "updated": "2026-12-19",
+ "fresh": true,
+ "dates": {
+  "2026-12-20": 1044,
+  "2026-12-24": 1223,
+  "2026-12-27": 1671,
+  "2027-01-05": 1063
+ },
+ "dates_from": "2026-12-20",
+ "dates_to": "2027-01-05"
+}

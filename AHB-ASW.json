@@ -1,0 +1,20 @@
+{
+ "from": "AHB",
+ "to": "ASW",
+ "from_ar": "أبها",
+ "to_ar": "أسوان",
+ "price": 4408,
+ "date": "2027-01-01",
+ "image": "https://yoridatravel-creator.github.io/fares/img/AHB-ASW.png",
+ "updated": "2026-12-19",
+ "fresh": true,
+ "dates": {
+  "2026-12-25": 2739,
+  "2027-01-01": 4408,
+  "2027-01-03": 8461,
+  "2027-01-04": 2484,
+  "2027-01-05": 4408
+ },
+ "dates_from": "2026-12-25",
+ "dates_to": "2027-01-05"
+}
