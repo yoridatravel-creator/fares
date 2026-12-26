@@ -1,0 +1,20 @@
+{
+ "from": "TIF",
+ "to": "HRG",
+ "from_ar": "الطائف",
+ "to_ar": "الغردقة",
+ "price": 848,
+ "date": "2026-12-27",
+ "image": "https://yoridatravel-creator.github.io/fares/img/TIF-HRG.png",
+ "updated": "2026-12-26",
+ "fresh": true,
+ "dates": {
+  "2026-12-27": 848,
+  "2026-12-30": 848,
+  "2027-01-01": 926,
+  "2027-01-02": 848,
+  "2027-01-03": 848
+ },
+ "dates_from": "2026-12-27",
+ "dates_to": "2027-01-03"
+}

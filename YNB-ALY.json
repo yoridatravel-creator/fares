@@ -1,0 +1,19 @@
+{
+ "from": "YNB",
+ "to": "ALY",
+ "from_ar": "ينبع",
+ "to_ar": "الإسكندرية",
+ "price": 1379,
+ "date": "2026-12-28",
+ "image": "https://yoridatravel-creator.github.io/fares/img/YNB-ALY.png",
+ "updated": "2026-12-26",
+ "fresh": true,
+ "dates": {
+  "2026-12-26": 6262,
+  "2026-12-28": 1379,
+  "2027-01-02": 10810,
+  "2027-01-04": 1446
+ },
+ "dates_from": "2026-12-26",
+ "dates_to": "2027-01-04"
+}
