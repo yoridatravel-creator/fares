@@ -1,0 +1,20 @@
+{
+ "from": "ASW",
+ "to": "YNB",
+ "from_ar": "أسوان",
+ "to_ar": "ينبع",
+ "price": 1243,
+ "date": "2027-01-19",
+ "image": "https://yoridatravel-creator.github.io/fares/img/ASW-YNB.png",
+ "updated": "2027-01-02",
+ "fresh": true,
+ "dates": {
+  "2027-01-19": 1243,
+  "2027-01-21": 1283,
+  "2027-01-26": 1480,
+  "2027-01-27": 1394,
+  "2027-01-30": 1695
+ },
+ "dates_from": "2027-01-19",
+ "dates_to": "2027-01-30"
+}

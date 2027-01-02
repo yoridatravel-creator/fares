@@ -1,0 +1,20 @@
+{
+ "from": "LXR",
+ "to": "YNB",
+ "from_ar": "الأقصر",
+ "to_ar": "ينبع",
+ "price": 1283,
+ "date": "2027-01-21",
+ "image": "https://yoridatravel-creator.github.io/fares/img/LXR-YNB.png",
+ "updated": "2027-01-02",
+ "fresh": true,
+ "dates": {
+  "2027-01-19": 1305,
+  "2027-01-21": 1283,
+  "2027-01-26": 1640,
+  "2027-01-27": 1488,
+  "2027-01-30": 1448
+ },
+ "dates_from": "2027-01-19",
+ "dates_to": "2027-01-30"
+}

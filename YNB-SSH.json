@@ -1,0 +1,20 @@
+{
+ "from": "YNB",
+ "to": "SSH",
+ "from_ar": "ينبع",
+ "to_ar": "شرم الشيخ",
+ "price": 653,
+ "date": "2027-01-19",
+ "image": "https://yoridatravel-creator.github.io/fares/img/YNB-SSH.png",
+ "updated": "2027-01-02",
+ "fresh": true,
+ "dates": {
+  "2027-01-19": 653,
+  "2027-01-21": 762,
+  "2027-01-26": 778,
+  "2027-01-28": 762,
+  "2027-01-31": 672
+ },
+ "dates_from": "2027-01-19",
+ "dates_to": "2027-01-31"
+}
